@@ -41,7 +41,7 @@ layers:
   - {t: '$$mdi:keyboard-space$$', h: Mouse Layer}
   - $$mdi:pan-up$$
   - {t: ▽, type: trans}
-  - F10
+  - Meh+S
   - {t: '$$mdi:apple-keyboard-shift$$', h: Device Layer}
   - $$mdi:pan-left$$
   - $$mdi:pan-down$$
