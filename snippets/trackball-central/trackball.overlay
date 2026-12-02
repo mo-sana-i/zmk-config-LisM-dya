@@ -60,7 +60,7 @@
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
         scale-multiplier = <1>;
-        scale-divisor = <2>;
+        scale-divisor = <1>;
         rotation-degrees = <0>;
         track-remainders;
         active-layers = <0x80000000>;
@@ -76,11 +76,10 @@
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
-        scale-multiplier = <2>;
+        scale-multiplier = <1>;
         scale-divisor = <1>;
         rotation-degrees = <0>;
         track-remainders;
-        xy-to-scroll-enabled;
         active-layers = <0x80000000>;
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
