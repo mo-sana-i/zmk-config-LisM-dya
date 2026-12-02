@@ -45,18 +45,18 @@
     input-processors = 
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
         <&mouse_runtime_input_processor>,
-        <&cursor_slow>,
-        <&scroll_fast>,
-        <&spare>;
+        <&mouse2>,
+        <&mouse3>,
+        <&mouse4>;
 };
 
 // DYA: 追加の runtime input processor (器のみ)
 // active-layers は存在しないレイヤー (bit 31) に固定し、無効な状態で用意する。
 // 対象レイヤーの割り当ては DYA Studio からライブ編集で行う。
 / {
-    cursor_slow: cursor_slow {
+    mouse2: mouse2 {
         compatible = "zmk,input-processor-runtime";
-        processor-label = "cursor_slow";
+        processor-label = "mouse2";
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
@@ -71,9 +71,9 @@
         #input-processor-cells = <0>;
     };
 
-    scroll_fast: scroll_fast {
+    mouse3: mouse3 {
         compatible = "zmk,input-processor-runtime";
-        processor-label = "scroll_fast";
+        processor-label = "mouse3";
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
@@ -88,9 +88,9 @@
         #input-processor-cells = <0>;
     };
 
-    spare: spare {
+    mouse4: mouse4 {
         compatible = "zmk,input-processor-runtime";
-        processor-label = "spare";
+        processor-label = "mouse4";
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
