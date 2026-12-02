@@ -46,7 +46,8 @@
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
         <&mouse_runtime_input_processor>,
         <&cursor_slow>,
-        <&scroll_fast>;
+        <&scroll_fast>,
+        <&spare>;
 };
 
 // DYA: 追加の runtime input processor (器のみ)
@@ -73,6 +74,23 @@
     scroll_fast: scroll_fast {
         compatible = "zmk,input-processor-runtime";
         processor-label = "scroll_fast";
+        type = <INPUT_EV_REL>;
+        x-codes = <INPUT_REL_X>;
+        y-codes = <INPUT_REL_Y>;
+        scale-multiplier = <1>;
+        scale-divisor = <1>;
+        rotation-degrees = <0>;
+        track-remainders;
+        active-layers = <0x80000000>;
+        temp-layer-transparent-behavior = <&trans>;
+        temp-layer-kp-behavior = <&kp>;
+        temp-layer-keep-keycodes = <LEFT_CONTROL LEFT_SHIFT LEFT_ALT LEFT_GUI RIGHT_CONTROL RIGHT_SHIFT RIGHT_ALT RIGHT_GUI>;
+        #input-processor-cells = <0>;
+    };
+
+    spare: spare {
+        compatible = "zmk,input-processor-runtime";
+        processor-label = "spare";
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
