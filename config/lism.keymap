@@ -73,7 +73,7 @@
                 &mt Q GRAVE  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P
                 &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &mt RIGHT_BRACKET L  &mt APOSTROPHE ENTER
                 &mt LSHIFT Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &mt SLASH SEMICOLON
-                &kp LCTRL  &kp LGUI  &kp LALT  &msc SCRL_UP  &lt 1 SPACE  &lt 2 LANG1  &kp BACKSPACE  &lt 1 SPACE  &msc SCRL_UP  &trans  &kp LS(LC(LA(S)))  &lt 4 LSHIFT
+                &kp LCTRL  &kp LGUI  &kp LALT  &msc SCRL_UP  &lt 1 SPACE  &lt 2 LANG1  &kp BACKSPACE  &lt 1 SPACE  &msc SCRL_UP  &trans  &mt RSHIFT LC(LA(S))  &lt 4 LSHIFT
                 &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT
             >;
             sensor-bindings = <&enc_scroll>;
